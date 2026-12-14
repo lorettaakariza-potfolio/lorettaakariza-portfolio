@@ -27,4 +27,4 @@ Education & Certifications
 MSc Business Intelligence & Analytics, University of Huddersfield
 PMP® | IBM Data Analyst Professional Certificate
 
-Email: l.akariza@analytica-mo.com LinkedIn: www.linkedin.com/in/loretta-akariza-a82973193
+LinkedIn: www.linkedin.com/in/loretta-akariza-a82973193
